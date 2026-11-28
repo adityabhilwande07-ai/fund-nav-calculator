@@ -30,4 +30,10 @@ Microsoft Excel (formulas, cross-sheet links, charts)
 - A control check on the NAV sheet confirms the arithmetic
 
 ## What I Learned
-(I will write this in my own words)
+- NAV is the price of one unit of a mutual fund. It is calculated by
+  subtracting liabilities from assets and dividing by the number of units.
+- Accrued expenses like management and audit fees reduce the NAV even
+  before they are paid, so they must be recorded every day.
+- A control check helps catch errors early, which is important in
+  fund accounting where accuracy matters.
+
